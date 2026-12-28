@@ -1,0 +1,15 @@
+fieldset {
+    border: 2px solid #000;
+    padding: 8px;
+    margin-bottom: 7px;
+    max-width: 100px;
+    min-width: 200px;
+} 
+.proo {
+    font-size: 14px;
+    color: #792727;
+    margin-bottom: 10px;
+    width: 20%;
+    margin: 5px 0;
+    text-align: center;
+}

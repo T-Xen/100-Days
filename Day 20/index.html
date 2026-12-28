@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>KallyBoy Support — Customer Care</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <input class="switch" type="radio" name="screen" id="view-dashboard" checked>
+  <input class="switch" type="radio" name="screen" id="view-chat">
+  <input class="switch" type="radio" name="screen" id="view-tickets">
+  <input class="switch" type="radio" name="screen" id="view-notifications">
+  <input class="switch" type="radio" name="screen" id="view-profile">
+  <input class="switch" type="radio" name="screen" id="view-login">
+
+  <div class="app">
+    <aside class="sidebar">
+      <label class="brand" for="view-dashboard" aria-label="KallyBoy Support home">
+        <span class="brand-mark">KB</span>
+        <span>KallyBoy <small>SUPPORT CENTER</small></span>
+      </label>
+      <div class="nav-caption">Workspace</div>
+      <nav aria-label="Main navigation">
+        <label class="nav-item nav-dashboard" for="view-dashboard"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="5" rx="2"/><rect x="13" y="10" width="8" height="11" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/></svg><span>Overview</span></label>
+        <label class="nav-item nav-chat" for="view-chat"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5Z"/></svg><span>Live chat</span><span class="count">1</span></label>
+        <label class="nav-item nav-tickets" for="view-tickets"><svg viewBox="0 0 24 24"><path d="M4 5h16v4a3 3 0 0 0 0 6v4H4v-4a3 3 0 0 0 0-6V5Z"/><path d="M13 8v2m0 4v2"/></svg><span>My tickets</span><span class="count">3</span></label>
+        <label class="nav-item nav-notifications" for="view-notifications"><svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg><span>Notifications</span><span class="count">2</span></label>
+      </nav>
+      <div class="nav-caption">Account</div>
+      <label class="nav-item nav-profile" for="view-profile"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M5 21a7 7 0 0 1 14 0"/></svg><span>My profile</span></label>
+      <div class="sidebar-bottom">
+        <div class="help-card">
+          <div class="help-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9a2.5 2.5 0 1 1 4.2 1.8c-1.1.9-1.8 1.2-1.8 2.7M12 17h.01"/></svg></div>
+          <strong>Need a hand?</strong>
+          <p>Our friendly team is one message away.</p>
+          <label class="help-button" for="view-chat">Talk to support</label>
+        </div>
+        <label class="user-mini" for="view-profile">
+          <span class="avatar avatar-sm">JD</span><div><strong>Jordan Davis</strong><small>jordan.d@email.com</small></div><span class="dots">···</span>
+        </label>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="breadcrumbs">Workspace <span> / </span> <b id="crumb">Overview</b></div>
+        <div class="top-actions">
+          <label class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input aria-label="Search support" placeholder="Search anything..."></label>
+          <label class="icon-button" for="view-notifications" aria-label="View notifications"><svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg><i class="notification-dot"></i></label>
+          <label class="avatar avatar-sm" for="view-profile" aria-label="Open profile">JD</label>
+        </div>
+      </header>
+      <div class="myswitch">
+        <h1>Dark Mode</h1>
+        <label class="switch-toggle">   
+          <input type="checkbox" id="dark-mode-toggle">
+          <span class="slider round"></span>    
+
+      </div>
+
+      <section class="screen screen-dashboard">
+        <div class="page-heading"><div><div class="eyebrow">MONDAY, MAY 20, 2024</div><h1>Good morning, Jordan <span aria-hidden="true">✦</span></h1><p>How can we make your day a little easier?</p></div><label class="primary-button" for="view-tickets"><svg viewBox="0 0 24 24"><path d="M12 5v14m-7-7h14"/></svg>New support ticket</label></div>
+        <div class="welcome-banner"><div class="welcome-copy"><div class="date">YOUR SUPPORT, ALL IN ONE PLACE</div><h2>We're here whenever<br>you need us.</h2><p>Find answers, get help, and keep things moving.</p></div><div class="banner-art"><span class="brand-mark">KB</span></div></div>
+        <div class="stats">
+          <div class="stat-card"><span class="stat-icon stat-blue"><svg viewBox="0 0 24 24"><path d="M4 5h16v4a3 3 0 0 0 0 6v4H4v-4a3 3 0 0 0 0-6V5Z"/><path d="M13 8v2m0 4v2"/></svg></span><div><small>Open tickets</small><strong>03</strong></div><span class="stat-trend">2 active</span></div>
+          <div class="stat-card"><span class="stat-icon stat-orange"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><small>In progress</small><strong>02</strong></div><span class="stat-trend" style="background:#fff4e7;color:#dc9844">Being solved</span></div>
+          <div class="stat-card"><span class="stat-icon stat-green"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span><div><small>Resolved</small><strong>12</strong></div><span class="stat-trend">+3 this month</span></div>
+        </div>
+        <div class="section-heading"><h2>What can we help with?</h2><button class="text-link" type="button">View all services <span>→</span></button></div>
+        <div class="categories">
+          <button class="category-card" type="button"><span class="category-icon cat-purple"><svg viewBox="0 0 24 24"><path d="m12 3 2.3 6.7L21 12l-6.7 2.3L12 21l-2.3-6.7L3 12l6.7-2.3L12 3Z"/><path d="m19 3 .7 2.3L22 6l-2.3.7L19 9l-.7-2.3L16 6l2.3-.7L19 3Z"/></svg></span><span><strong>Graphic Design</strong><small>Creative &amp; artwork</small></span><span class="category-arrow">›</span></button>
+          <button class="category-card" type="button"><span class="category-icon cat-blue"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M5 17H3V9h18v8h-2"/><path d="M7 14h10v7H7zM7 11h.01"/></svg></span><span><strong>Printing services</strong><small>Orders &amp; print quality</small></span><span class="category-arrow">›</span></button>
+          <button class="category-card" type="button"><span class="category-icon cat-orange"><svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 8 9 5 9-5M3 8v9l9 5 9-5V8M12 13v9"/></svg></span><span><strong>Packaging</strong><small>Boxes &amp; materials</small></span><span class="category-arrow">›</span></button>
+          <button class="category-card" type="button"><span class="category-icon cat-green"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5Z"/></svg></span><span><strong>General inquiry</strong><small>We're happy to help</small></span><span class="category-arrow">›</span></button>
+        </div>
+        <div class="dashboard-grid">
+          <section class="panel ticket-panel">
+            <div class="panel-heading"><div><h2>Recent support requests</h2><div class="sub">Keep track of your latest requests</div></div><button class="text-link" type="button">See all →</button></div>
+            <div class="panel-inner"><table class="ticket-table"><thead><tr><th>TICKET</th><th>SUBJECT</th><th>DATE</th><th>STATUS</th></tr></thead><tbody>
+              <tr><td>#KB-2841</td><td><span class="ticket-title">Business card color variation</span></td><td>May 18, 2024</td><td><span class="status status-progress">In progress</span></td></tr>
+              <tr><td>#KB-2837</td><td><span class="ticket-title">Packaging design — final files</span></td><td>May 16, 2024</td><td><span class="status status-open">Open</span></td></tr>
+              <tr><td>#KB-2812</td><td><span class="ticket-title">Invoice for April print order</span></td><td>May 10, 2024</td><td><span class="status status-resolved">Resolved</span></td></tr>
+            </tbody></table></div>
+          </section>
+          <div>
+            <section class="panel conversation-card">
+              <div class="chat-head"><span class="avatar avatar-sm" style="background:#fce8df;color:#bc7255">AM</span><span><strong>Alex Morgan</strong><small><i class="online-dot"></i> Support specialist · Online</small></span><button class="text-link" style="margin-left:auto" type="button">Open chat</button></div>
+              <div class="chat-preview"><div class="chat-time">Today, 10:42 AM</div><div class="bubble">Hi Jordan! I've reviewed your artwork and have an update for you.</div><div class="bubble mine">That would be great, thank you!</div></div>
+              <div class="chat-compose"><input aria-label="Write a message" placeholder="Write a message..."><button class="send-button" type="button" aria-label="Open live chat"><svg viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4 20-7ZM22 2 11 13"/></svg></button></div>
+            </section>
+            <section class="panel activity-panel"><div class="panel-heading"><div><h2>Latest updates</h2></div><button class="text-link" type="button">All updates</button></div>
+              <div class="activity-item"><span class="activity-icon"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span><div><p>Your ticket <b>#KB-2812</b> was resolved.</p><small>2 hours ago</small></div></div>
+              <div class="activity-item"><span class="activity-icon" style="background:#fff3e7;color:#e3a04d"><svg viewBox="0 0 24 24"><path d="M12 8v4l3 2"/><circle cx="12" cy="12" r="9"/></svg></span><div><p>Alex replied to <b>#KB-2841</b>.</p><small>Yesterday, 4:18 PM</small></div></div>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen screen-chat">
+        <div class="page-heading"><div><div class="eyebrow">WE'RE HERE TO HELP</div><h1>Live support</h1><p>Chat with our team and get answers in real time.</p></div><span class="status status-resolved">Average reply · 2 min</span></div>
+        <div class="chat-layout">
+          <section class="panel full-chat"><div class="chat-head"><span class="avatar avatar-sm" style="background:#fce8df;color:#bc7255">AM</span><span><strong>Alex Morgan</strong><small><i class="online-dot"></i> Support specialist · Online now</small></span><button class="icon-button" style="margin-left:auto" aria-label="More chat options">···</button></div>
+            <div class="chat-messages"><div class="chat-time">Today, May 20</div>
+              <div class="message"><span class="avatar" style="background:#fce8df;color:#bc7255">AM</span><div class="bubble">Hi Jordan! Thanks for getting in touch. How can I help you today?<small>10:40 AM</small></div></div>
+              <div class="message outgoing"><div class="bubble">Hi Alex! I had a question about the color variation on my latest business card order.<small>10:41 AM · ✓✓</small></div></div>
+              <div class="message"><span class="avatar" style="background:#fce8df;color:#bc7255">AM</span><div class="bubble">Absolutely! I've reviewed your artwork and the print proof. I can see what you mean — I'm looking into it with our print team now.<small>10:42 AM</small></div></div>
+              <div class="message outgoing"><div class="bubble">That would be great, thank you!<small>10:43 AM · ✓✓</small></div></div>
+              <div class="typing"><i></i><i></i><i></i> Alex is typing</div>
+            </div>
+            <div class="chat-compose"><button class="attach" type="button" aria-label="Attach a file"><svg viewBox="0 0 24 24"><path d="m21.4 11.1-8.5 8.5a6 6 0 0 1-8.5-8.5l8.5-8.5a4 4 0 0 1 5.7 5.7l-8.5 8.5a2 2 0 0 1-2.8-2.8l8-8"/></svg></button><input aria-label="Message Alex" placeholder="Type your message..."><button class="send-button" type="button" aria-label="Send message"><svg viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4 20-7ZM22 2 11 13"/></svg></button></div>
+          </section>
+          <aside class="chat-side"><section class="panel info-card"><span class="avatar" style="background:#fce8df;color:#bc7255">AM</span><h3>Alex Morgan</h3><p>Customer Care Specialist</p><span class="agent-state"><i class="online-dot"></i> Online</span><div class="info-divider"><strong>Here to help with</strong><br>Orders, artwork &amp; delivery<br><br><strong>Available</strong><br>Mon – Fri, 9am – 6pm</div></section><section class="panel info-card"><div class="activity-icon" style="margin:0 auto 10px"><svg viewBox="0 0 24 24"><path d="M4 5h16v4a3 3 0 0 0 0 6v4H4v-4a3 3 0 0 0 0-6V5Z"/></svg></div><h3>Related ticket</h3><p style="margin:6px 0;color:#526de3;font-weight:700">#KB-2841</p><p>Business card color variation</p><div style="margin-top:12px"><span class="status status-progress">In progress</span></div></section></aside>
+        </div>
+      </section>
+
+      <section class="screen screen-tickets">
+        <div class="page-heading"><div><div class="eyebrow">YOUR SUPPORT HISTORY</div><h1>My tickets</h1><p>Track every request and see the latest updates.</p></div><button class="primary-button" type="button"><svg viewBox="0 0 24 24"><path d="M12 5v14m-7-7h14"/></svg>Create new ticket</button></div>
+        <section class="panel content-panel"><div class="toolbar"><label class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input aria-label="Search tickets" placeholder="Search tickets..."></label><select class="select-filter" aria-label="Filter tickets"><option>All tickets</option><option>Open</option><option>In progress</option><option>Resolved</option></select></div>
+          <div class="ticket-row"><div class="ticket-ref">#KB-2841</div><div><strong>Business card color variation</strong><small>Printing services · Updated by Alex Morgan</small></div><div class="ticket-date">May 18, 2024</div><span class="status status-progress">In progress</span></div>
+          <div class="ticket-row"><div class="ticket-ref">#KB-2837</div><div><strong>Packaging design — final files</strong><small>Graphic design · Awaiting your response</small></div><div class="ticket-date">May 16, 2024</div><span class="status status-open">Open</span></div>
+          <div class="ticket-row"><div class="ticket-ref">#KB-2812</div><div><strong>Invoice for April print order</strong><small>General inquiry · Resolved by Sam Lee</small></div><div class="ticket-date">May 10, 2024</div><span class="status status-resolved">Resolved</span></div>
+          <div class="ticket-row"><div class="ticket-ref">#KB-2798</div><div><strong>Delivery address update</strong><small>Orders &amp; delivery · Resolved by Alex Morgan</small></div><div class="ticket-date">May 04, 2024</div><span class="status status-resolved">Resolved</span></div>
+          <div class="ticket-row"><div class="ticket-ref">#KB-2762</div><div><strong>Custom label material options</strong><small>Packaging · Resolved by Sam Lee</small></div><div class="ticket-date">Apr 28, 2024</div><span class="status status-resolved">Resolved</span></div>
+        </section>
+      </section>
+
+      <section class="screen screen-notifications">
+        <div class="page-heading"><div><div class="eyebrow">STAY IN THE LOOP</div><h1>Notifications</h1><p>Important updates about your tickets and orders.</p></div><button class="text-link" type="button">Mark all as read</button></div>
+        <section class="panel"><div class="panel-heading"><div><h2>Today</h2></div></div><div class="notification-list">
+          <div class="notification-item"><span class="activity-icon"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9"/></svg></span><div><strong>New message from Alex Morgan</strong><p>“I've reviewed your artwork and have an update for you.”</p><small>10:42 AM · Ticket #KB-2841</small></div><i class="unread"></i></div>
+          <div class="notification-item"><span class="activity-icon" style="background:#eaf8f2;color:#28a87a"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span><div><strong>Your ticket was resolved</strong><p>Your invoice request has been marked as resolved. Let us know if you need anything else.</p><small>9:15 AM · Ticket #KB-2812</small></div><i class="unread"></i></div>
+          <div class="notification-item"><span class="activity-icon" style="background:#fff3e7;color:#e3a04d"><svg viewBox="0 0 24 24"><path d="M3 7h13v11H3zM16 11h3l3 3v4h-6z"/><circle cx="7.5" cy="19" r="1.5"/><circle cx="18.5" cy="19" r="1.5"/></svg></span><div><strong>Your order is on its way</strong><p>Order #ORD-1092 has shipped. Estimated delivery is May 22.</p><small>Yesterday, 3:30 PM · Printing services</small></div></div>
+          <div class="notification-item"><span class="activity-icon" style="background:#f4efff;color:#8969e8"><svg viewBox="0 0 24 24"><path d="M12 3 9.5 9.5 3 12l6.5 2.5L12 21l2.5-6.5L21 12l-6.5-2.5L12 3Z"/></svg></span><div><strong>A little news from KallyBoy</strong><p>Meet our new eco-friendly paper range — beautiful prints, lighter footprint.</p><small>May 17, 2024 · Support announcement</small></div></div>
+        </div></section>
+      </section>
+
+      <section class="screen screen-profile">
+        <div class="page-heading"><div><div class="eyebrow">YOUR ACCOUNT</div><h1>My profile</h1><p>Manage your personal information and preferences.</p></div><label class="outline-button" for="view-login">Log out</label></div>
+        <div class="profile-layout"><section class="panel profile-card"><span class="avatar">JD</span><h3>Jordan Davis</h3><p>Customer since January 2023</p><button class="outline-button" type="button">Change photo</button></section>
+          <section class="panel profile-details"><h2>Personal information</h2><div class="form-grid"><div class="field"><label for="full-name">Full name</label><input id="full-name" value="Jordan Davis"></div><div class="field"><label for="email">Email address</label><input id="email" type="email" value="jordan.d@email.com"></div><div class="field"><label for="phone">Phone number</label><input id="phone" type="tel" value="+1 (555) 284-0193"></div><div class="field"><label for="company">Company</label><input id="company" value="Davis Creative Studio"></div></div><button class="primary-button" type="button">Save changes</button><div style="margin-top:24px;padding-top:19px;border-top:1px solid #edf0f5"><h2 style="margin-bottom:7px">Password &amp; security</h2><p style="margin-bottom:13px;color:#929cad;font-size:10px">Keep your account safe with a strong password.</p><button class="outline-button" type="button">Change password</button></div></section>
+        </div>
+      </section>
+    </main>
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <label class="mobile-dashboard" for="view-dashboard"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="5" rx="2"/><rect x="13" y="10" width="8" height="11" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/></svg>Home</label>
+      <label class="mobile-chat" for="view-chat"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5Z"/></svg>Chat</label>
+      <label class="mobile-tickets" for="view-tickets"><svg viewBox="0 0 24 24"><path d="M4 5h16v4a3 3 0 0 0 0 6v4H4v-4a3 3 0 0 0 0-6V5Z"/><path d="M13 8v2m0 4v2"/></svg>Tickets</label>
+      <label class="mobile-notifications" for="view-notifications"><svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg>Updates</label>
+      <label class="mobile-profile" for="view-profile"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M5 21a7 7 0 0 1 14 0"/></svg>Profile</label>
+    </nav>
+  </div>
+
+  <section class="login-screen">
+    <div class="login-card">
+      <div class="login-art"><label class="brand" for="view-dashboard"><span class="brand-mark">KB</span><span>KallyBoy <small>SUPPORT CENTER</small></span></label><div class="login-art-copy"><h2>A little help goes a long way.</h2><p>Get answers, track your requests, and stay connected with the people who make it happen.</p></div><div class="login-art-foot">Friendly support. Every step of the way.</div></div>
+      <form class="login-form" action="#">
+        <label class="brand login-logo-mobile" for="view-dashboard"><span class="brand-mark">KB</span><span>KallyBoy <small>SUPPORT CENTER</small></span></label>
+        <div class="eyebrow">WELCOME BACK</div><h1>Sign in to your account</h1><p>Good to see you again. Let's get you some help.</p>
+        <div class="field"><label for="login-email">Email address</label><input id="login-email" type="email" placeholder="you@company.com" autocomplete="email"></div>
+        <div class="field"><label for="login-password">Password</label><input id="login-password" type="password" placeholder="Enter your password" autocomplete="current-password"></div>
+        <div class="forgot-row"><label for="view-dashboard">Forgot password?</label></div>
+        <label class="primary-button" for="view-dashboard">Sign in</label>
+        <p class="login-bottom">New to KallyBoy? <label for="view-dashboard">Create an account</label></p>
+      </form>
+    </div>
+  </section>
+</body>
+</html>

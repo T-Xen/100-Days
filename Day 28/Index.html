@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Alex Event Registration Form</h1>
+    <fieldset>
+        <legend><h2>Event Registration Form</h2></legend>
+    <form>
+        <p>
+            <label>First Name</label>
+            <input type="text" name="first_name" />
+        </p>
+        <p>
+            <label>Last Name</label>
+            <input type="text" name="last_name" />
+        </p>
+        <p>
+            <label>Email</label>
+            <input type="email" name="email" />
+        </p>
+        <p>
+            <label>Phone Number</label>
+            <input type="tel" name="phone_number" />
+        </p>
+        <p>
+            <label>Event Date</label>
+            <input type="date" name="event_date" />
+        </p>
+        <p>
+            <label>Event Time</label>
+            <input type="time" name="event_time" />
+        </p>
+        <p>
+            <label>Number of Guests</label>
+            <input type="number" name="number_of_guests" min="1" />
+        </p>
+        <p>
+            <label>Message</label>
+            <textarea name="special_requests"></textarea>
+        </p>
+            <span>Experience</span>
+            <div class="experience-options">
+                <label><input type="radio" name="experience" value="beginner"> Beginner</label>
+                <label><input type="radio" name="experience" value="intermediate"> Intermediate</label>
+                <label><input type="radio" name="experience" value="advanced"> Advanced</label>
+                <input class="register-button" type="submit" name="submit" value="Register" />
+            </div>
+        </div>
+        <label class="terms"><input type="checkbox"> I agree to the terms and conditions</label>
+    </form>
+    </fieldset>
+</body>
+</html>

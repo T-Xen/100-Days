@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Sets the character encoding so text displays correctly. -->
+    <meta charset="UTF-8">
+    <!-- Makes the page width match the device screen and controls initial zoom. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Sets the title shown in the browser tab. -->
+    <title>Responsive Website</title>
+    <!-- Connects this page to the external CSS stylesheet. -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Contains the page heading and responsive navigation. -->
+    <header class="header">
+        <nav class="navbar">
+            <!-- Shows the website name and acts as a link back to the top. -->
+            <a class="logo" href="#home">My Website</a>
+
+            <!-- Uses a native details element so the menu works without JavaScript. -->
+            <details class="menu">
+                <!-- The summary is the visible menu button on small screens. -->
+                <summary class="menu-toggle">Menu</summary>
+
+                <!-- Contains the navigation links used on every screen size. -->
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </details>
+        </nav>
+    </header>
+
+    <!-- Displays the main introduction and a link to the services section. -->
+    <main>
+        <section class="hero" id="home">
+            <h2>Responsive Design</h2>
+            <p>Creating websites that look great on any device.</p>
+            <p>Resize the browser window to see the responsive effect.</p>
+            <a href="#about" class="btn">Learn More</a>
+        </section>
+
+        <!-- Provides a small section of text for the About link destination. -->
+        <section class="about" id="about">
+            <h2>About Us</h2>
+            <p>We design clear, accessible and responsive websites for every screen.</p>
+        </section>
+
+        <!-- Lists the available services in a responsive card layout. -->
+        <section class="services" id="services">
+            <h2>Our Services</h2>
+            <div class="service-cards">
+                <article class="card">
+                    <h3>Web Design</h3>
+                    <p>We create visually appealing and user-friendly websites.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Web Development</h3>
+                    <p>We build responsive and functional websites using modern technologies.</p>
+                </article>
+
+                <article class="card">
+                    <h3>SEO Optimization</h3>
+                    <p>We help improve your website's visibility on search engines.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Digital Marketing</h3>
+                    <p>We provide strategies to enhance your online presence and reach your audience.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Contains the copyright information and contact section anchor. -->
+    <footer id="contact">
+        <p>&copy; 2026 My Responsive Website. All rights reserved.</p>
+    </footer>
+</body>
+</html>

@@ -1,119 +1,133 @@
+/* Makes declared element widths and heights include padding and borders. */
 * {
     box-sizing: border-box;
 }
 
+/* Sets the default page-wide spacing, font, text color, and background. */
 body {
-    margin: 0;
-    min-height: 100vh;
-    foont-family: Arial, Helvetica, sans-serif;
-    color: #242424;
-    background: #f4f6f8;
+    margin: 0; /* Removes the browser's default outer spacing. */
+    min-height: 100vh; /* Makes the page at least as tall as the viewport. */
+    font-family: Arial, Helvetica, sans-serif; /* Uses common sans-serif fonts. */
+    color: #242424; /* Sets the default text color. */
+    background: #f4f6f8; /* Gives the page a light gray background. */
 }
 
+/* Arranges the page sections using CSS Grid. */
 .page-grid {
-    min-height: 100vh;
-    display: grid;
-    grid-template-columns: 220px minmax(0, 1fr);
-    grid-template-rows: auto 1fr auto;
-    grid-template-areas: 
-     "header header"
-     "sidebar main"
-     "footer footer";
+    min-height: 100vh; /* Keeps the layout at least viewport-height. */
+    display: grid; /* Turns this element into a grid container. */
+    grid-template-columns: 220px minmax(0, 1fr); /* Sidebar width, then flexible main content. */
+    grid-template-rows: auto 1fr auto; /* Header, expanding content, then footer. */
+    grid-template-areas:
+        "header header"
+        "sidebar main"
+        "footer footer"; /* Names and positions the desktop layout areas. */
 }
 
+/* Styles the page header and assigns it to the named grid area. */
 header {
-    grid-area: header;
-    padding: 1.25rem 2rem;
-    color: white;
-    background: #263b50;
+    grid-area: header; /* Places the header in the grid's header area. */
+    padding: 1.25rem 2rem; /* Adds space inside the header. */
+    color: white; /* Makes header text white. */
+    background: #263b50; /* Gives the header a dark blue background. */
 }
 
+/* Removes default heading margins in the header and sidebar. */
 header h1,
 .sidebar h1 {
     margin: 0;
 }
 
+/* Styles the category sidebar. */
 .sidebar {
-    grid-area: sidebar;
-    padding: 1.5rem;
-    background: #e5ebf0;
+    grid-area: sidebar; /* Places the sidebar in the grid's sidebar area. */
+    padding: 1.5rem; /* Adds space inside the sidebar. */
+    background: #e5ebf0; /* Distinguishes the sidebar with a light background. */
 }
 
+/* Adjusts the sidebar heading's spacing and size. */
 .sidebar h1 {
-    margin-bottom: 1rem;
-    font-size: 1.25rem;
+    margin-bottom: 1rem; /* Adds space below the heading. */
+    font-size: 1.25rem; /* Makes the heading slightly larger than body text. */
 }
 
+/* Resets the category list's default spacing and bullets. */
 .sidebar ul {
-    margin: 0;
-    padding: 0;
-    list-style: none;
+    margin: 0; /* Removes the list's default outer spacing. */
+    padding: 0; /* Removes the list's default indentation. */
+    list-style: none; /* Hides the default bullet points. */
 }
 
+/* Adds space above each category except the first one. */
 .sidebar li + li {
     margin-top: 0.75rem;
 }
 
+/* Sets the category link appearance. */
 .sidebar a {
-    color: #263b50;
-    text-decoration: none;
+    color: #263b50; /* Uses the same dark blue as the header. */
+    text-decoration: none; /* Removes the default underline. */
 }
 
+/* Shows an underline when a link is hovered or reached by keyboard focus. */
 .sidebar a:hover,
 .sidebar a:focus-visible {
     text-decoration: underline;
 }
 
+/* Styles and positions the main gallery content. */
 main {
-    grid-area: main;
-    min-width: 0;
-    padding: 2rem;
+    grid-area: main; /* Places the main content in the grid's main area. */
+    min-width: 0; /* Allows the grid item to shrink without overflowing. */
+    padding: 2rem; /* Adds space around the gallery. */
 }
 
-
+/* Creates a responsive grid of photos. */
 .gallery {
-    display: grid;
+    display: grid; /* Arranges images in a CSS Grid. */
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 1rem;
+    /* Fits as many columns as possible; each is at least 220px and can grow. */
+    gap: 1rem; /* Adds spacing between photos. */
 }
 
+/* Makes gallery images fill their grid cells and display consistently. */
 .gallery img {
-    display: block;
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
-    border-radius: 8px;
-    background: #d7dde2;
+    display: block; /* Prevents extra inline-image space below each image. */
+    width: 100%; /* Fills the width of the image's grid cell. */
+    aspect-ratio: 4 / 3; /* Gives every image the same 4:3 display shape. */
+    object-fit: cover; /* Fills that shape while cropping excess image area. */
+    border-radius: 8px; /* Rounds the image corners. */
+    background: #d7dde2; /* Shows a neutral color while an image loads. */
 }
 
+/* Styles and positions the page footer. */
 footer {
-    grid-area: footer;
-    padding: 1rem 2rem;
-    color: white;
-    text-align: center;
-    background: #263b50;
+    grid-area: footer; /* Places the footer in the grid's footer area. */
+    padding: 1rem 2rem; /* Adds space inside the footer. */
+    color: white; /* Makes footer text white. */
+    text-align: center; /* Centers the copyright text. */
+    background: #263b50; /* Matches the header background. */
 }
 
+/* Removes the default paragraph margin inside the footer. */
 footer p {
     margin: 0;
 }
 
-@media (max-width: 640px)
-{
+/* Changes the layout on smaller screens such as phones. */
+@media (max-width: 640px) {
     .page-grid {
-        grid-template-columns: 1fr;
-        grid-template-rows: auto 1fr auto auto;
-        grid-template-areas: 
-         "header"
-         "main"
-         "sidebar"
-         "footer";
+        grid-template-columns: 1fr; /* Changes the page to a single column. */
+        grid-template-rows: auto 1fr auto auto; /* Sets row sizing for the mobile layout. */
+        grid-template-areas:
+            "header"
+            "main"
+            "sidebar"
+            "footer"; /* Stacks the sections vertically. */
     }
 
+    /* Reduces sidebar padding on smaller screens. */
     .sidebar {
         padding: 1rem 2rem;
     }
 }
-
-
-

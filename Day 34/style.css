@@ -1,0 +1,235 @@
+/* Resets spacing and includes padding and borders inside element widths. */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Enables smooth scrolling when a navigation link targets a section. */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Sets the global font, spacing, colors and page background. */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f5f5f5;
+    color: #1f2937;
+}
+
+/* Adds the dark blue background used for the top navigation area. */
+.header {
+    background-color: #172554;
+    color: white;
+}
+
+/* Aligns the website logo and menu within a contained navigation bar. */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: min(100%, 1200px);
+    margin: 0 auto;
+    padding: 1rem;
+    position: relative;
+}
+
+/* Styles the logo as a visible navigation link. */
+.logo {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* Keeps the menu details container from showing browser spacing issues. */
+.menu {
+    margin-left: auto;
+}
+
+/* Removes the default disclosure triangle and styles the mobile menu button. */
+.menu-toggle {
+    display: block;
+    list-style: none;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 6px;
+    padding: 0.45rem 0.75rem;
+    cursor: pointer;
+}
+
+/* Hides the browser's default marker in browsers that support it. */
+.menu-toggle::-webkit-details-marker {
+    display: none;
+}
+
+/* Displays an open menu as a stacked panel below the navigation bar. */
+.nav-links {
+    list-style: none;
+    position: absolute;
+    top: calc(100% - 0.25rem);
+    left: 1rem;
+    right: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    background-color: #172554;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Styles each navigation link and adds comfortable touch spacing. */
+.nav-links a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 0.75rem 1rem;
+}
+
+/* Changes the link background on hover and keyboard focus. */
+.nav-links a:hover,
+.nav-links a:focus-visible {
+    background-color: #2563eb;
+}
+
+/* Centers the hero content and gives it a light blue background. */
+.hero {
+    text-align: center;
+    padding: clamp(3rem, 10vw, 6rem) 1rem;
+    background-color: #dbeafe;
+}
+
+/* Controls the hero heading size responsively. */
+.hero h2 {
+    font-size: clamp(2rem, 7vw, 3.5rem);
+    margin-bottom: 1rem;
+}
+
+/* Limits and spaces the hero text for comfortable reading. */
+.hero p {
+    max-width: 650px;
+    margin: 0 auto 1.5rem;
+}
+
+.hero p + p {
+    margin-bottom: 1.5rem;
+}
+
+/* Creates the prominent call-to-action button. */
+.btn {
+    display: inline-block;
+    background-color: #172554;
+    color: white;
+    text-decoration: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+}
+
+/* Changes the button appearance when a pointer or keyboard hovers over it. */
+.btn:hover,
+.btn:focus-visible {
+    background-color: #2563eb;
+}
+
+/* Adds breathing room and centers the about section. */
+.about {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 3rem 1rem;
+    text-align: center;
+}
+
+.about h2 {
+    margin-bottom: 1rem;
+}
+
+/* Adds outer spacing to the services section. */
+.services {
+    padding: 3rem 1rem;
+    background-color: #e8eef7;
+}
+
+/* Centers and styles the services heading. */
+.services h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+/* Uses one card column on phones and closes around the cards. */
+.service-cards {
+    width: min(100%, 1200px);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+/* Styles every service card and gives it a subtle lift effect. */
+.card {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(23, 37, 84, 0.08);
+}
+
+/* Adds spacing above each card title. */
+.card h3 {
+    margin-bottom: 0.5rem;
+}
+
+/* Styles the bottom footer to match the navigation area. */
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+}
+
+/* Tablet rules: align the navigation horizontally and use two card columns. */
+@media (min-width: 768px) {
+    .navbar {
+        padding: 1rem 2rem;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .menu:not([open]) .nav-links,
+    .menu[open] .nav-links {
+        display: flex;
+        position: static;
+        flex-direction: row;
+        gap: 0.25rem;
+        width: auto;
+        border: none;
+        overflow: visible;
+    }
+
+    .nav-links a {
+        border-radius: 5px;
+        padding: 0.55rem 0.75rem;
+    }
+
+    .service-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Desktop rules: add four columns and wider outer spacing. */
+@media (min-width: 1024px) {
+    .navbar {
+        padding-inline: 2rem;
+    }
+
+    .service-cards {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .services {
+        padding: 4rem 2rem;
+    }
+}
+
